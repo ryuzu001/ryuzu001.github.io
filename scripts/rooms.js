@@ -304,7 +304,8 @@ const rooms = [
     photoname: "cloudescape",
     rooms: [
       { name:"Edeline" },
-      { name:"Cold Case" }
+      { name:"Cold Case" },
+      { name:"Kapow Komics" }
     ]
   },
   {
