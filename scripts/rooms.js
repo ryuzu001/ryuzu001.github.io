@@ -869,7 +869,8 @@ const rooms = [
     rooms: [
       { name:"Mafia Heist" },
       { name:"Curse of the Black Knight" },
-      { name:"Curse of the Black Knight" }
+      { name:"Curse of the Black Knight" },
+      { name:"The Attic [Christmas Version]" }
     ]
   },
   {
